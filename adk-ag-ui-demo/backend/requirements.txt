@@ -1,0 +1,6 @@
+google-adk
+google-genai
+ag_ui_adk
+fastapi
+uvicorn
+python-dotenv
