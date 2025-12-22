@@ -25,4 +25,60 @@ Expected Outcomes:
 Autonomous test case generation and optimization.
 Enhanced test coverage and performance insights.
 Secure, cloud-native deployment of agentic workflows.
+************************************************************************************************************************************************************************
+
+1. Enhancing Client Engagement & Expanding Service Offerings (30%)
+Key Contributions:
+
+AI-Driven Solutions for Clients: Delivered multiple AI-powered automation features (e.g., SHARP AI, Mariner, Playwright MCP) that directly address client pain points, such as test flakiness, root cause analysis, and test data management.
+
+Strategic Insights: Provided clients with actionable insights by integrating advanced analytics (e.g., AI-powered failure categorization, test coverage metrics) and reporting, improving transparency and satisfaction.
+
+Service Expansion: Introduced new offerings such as autonomous test case generation using Vertex AI and Gemini, and agentic test automation frameworks, enabling clients to adopt next-gen testing practices.
+
+2. Building a Stronger Automation Team, Leadership & Mentorship (20%)
+Key Contributions:
+
+Mentorship: Actively mentored junior team members and client staff, guiding them in advanced automation, AI integration, and best practices for Playwright, MCP, and agentic frameworks.
+
+Internal Enablement: Led internal training sessions on AI-driven automation, Playwright MCP, and context-driven test generation, fostering a culture of innovation and technical excellence.
+
+Knowledge Sharing: Authored and maintained detailed guides and standards for agentic automation, ensuring knowledge transfer and upskilling across the team.
+Agentic Automation - Mariner , Playwright Automation Governance and Standards
+
+3. Driving Innovation & Improving Efficiency (10%)
+Key Contributions:
+
+Innovation Initiatives: Architected and implemented proprietary frameworks for agentic test automation, leveraging Google Vertex AI, Model Context Protocol (MCP), and Playwright MCP for autonomous, context-aware test generation and execution.
+
+Playwright MCP
+
+Reusable Assets: Developed reusable test case generators, prompt templates, and context files, significantly reducing manual effort and cycle times.
+
+Process Improvements: Automated test case creation from Jira/Gherkin, integrated AI for root cause analysis, and improved test coverage and reporting, resulting in measurable efficiency gains.
+
+1. Test Automation Coverage Metrics
+
+4. Establish and Scale AI-Driven Agentic Test Automation (40%)
+Key Contributions:
+
+Framework Architecture: Designed and implemented a scalable, AI-powered agentic test automation framework using Google Vertex AI, integrated with MCP for orchestration, observability, and security.
+
+EQE - Agentic Automation - Mariner
+
+Specialized Agents: Developed and deployed specialized agents (Test Case Manager, Coverage Gap Identifier, Security Testing Agent) using Vertex AI tools (Generative AI Workbench, AutoML, Model Garden).
+
+Workflow Automation: Automated test workflows with Vertex AI Pipelines, ensuring robust monitoring, governance, and cloud-native deployment.
+
+Outcomes Delivered:
+
+Autonomous test case generation and optimization.
+
+Enhanced test coverage and actionable performance insights.
+
+Secure, enterprise-grade deployment of agentic workflows.
+
+Playwright API Centralized Framework
+
+APEX
 
